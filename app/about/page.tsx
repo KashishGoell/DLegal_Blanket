@@ -105,7 +105,7 @@ export default function AboutPage() {
                   Pradeep Nirvan
                 </h3>
                 <p className="text-accent font-semibold mb-2">
-                  Senior Partner
+                  Advocate
                 </p>
                 <p className="text-foreground/70 text-sm">
                   M.A., LLB
