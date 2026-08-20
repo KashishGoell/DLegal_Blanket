@@ -15,13 +15,18 @@ export default function AreasOfPractice() {
       description:
         "Our firm has wide experience in company law and corporate compliance. We regularly advise on shareholder agreements, employee-related matters, corporate structuring, commercial agreements, policy frameworks, and founders' investments.",
     },
+    {
+      title: "Mortgage Legal Support Services",
+      description:
+        "We provide end-to-end mortgage legal support including legal report preparation, Title Search Report (TSR) search and verification, PDD (Property Document Details) collection, and encumbrance and chain-of-title verification. Backed by a dedicated team with pan-India reach and strong coordination with Sub-Registrar and Revenue offices, we support banks, NBFCs, and HFCs with quality-checked reports and strict TAT compliance.",
+    },
   ]
 
   return (
     <section className="py-16 md:py-24 bg-primary/5">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center text-foreground">Our Areas of Practice</h2>
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {practices.map((practice, index) => (
             <div
               key={index}

@@ -56,6 +56,13 @@ export default function Header() {
               Matrimonial Matters
               <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-accent group-hover:w-full transition-all duration-300"></span>
             </Link>
+            <Link
+              href="/mortgage-legal-support"
+              className="text-sm font-semibold hover:text-accent transition-colors duration-200 relative group"
+            >
+              Mortgage Legal Support
+              <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-accent group-hover:w-full transition-all duration-300"></span>
+            </Link>
           </nav>
 
           {/* Mobile Menu Button */}
@@ -97,6 +104,13 @@ export default function Header() {
               onClick={() => setIsOpen(false)}
             >
               Matrimonial Matters
+            </Link>
+            <Link
+              href="/mortgage-legal-support"
+              className="text-sm font-semibold hover:text-accent transition-colors"
+              onClick={() => setIsOpen(false)}
+            >
+              Mortgage Legal Support
             </Link>
           </nav>
         )}
