@@ -6,11 +6,6 @@ export default function Offices() {
       address: "New Delhi",
       chamber: "246A",
     },
-    {
-      title: "Office & Communication Address",
-      location: "W-701, Amrapali Zodiac",
-      address: "Sector-120, Noida",
-    },
   ]
 
   return (
@@ -19,13 +14,14 @@ export default function Offices() {
         {/* Heading */}
         <div className="text-center mb-20">
           <h2 className="text-4xl md:text-5xl font-bold text-primary mb-6">
-            Our Offices
+            Our Office
           </h2>
           <div className="w-24 h-1.5 bg-gradient-to-r from-accent/0 via-accent to-accent/0 mx-auto rounded-full" />
         </div>
 
         {/* Office Cards */}
-        <div className="grid md:grid-cols-2 gap-10">
+        <div className="flex justify-center">
+          <div className="w-full max-w-xl">
           {offices.map((office, index) => (
             <div
               key={index}
@@ -71,6 +67,7 @@ export default function Offices() {
               </div>
             </div>
           ))}
+          </div>
         </div>
 
         {/* Contact Section */}
