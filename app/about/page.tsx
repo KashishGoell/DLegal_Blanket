@@ -71,7 +71,7 @@ export default function AboutPage() {
               Our Team
             </h2>
 
-            <div className="grid md:grid-cols-2 gap-12 mb-16">
+            <div className="grid md:grid-cols-1 gap-12 max-w-md mx-auto mb-16">
               {/* Deepak */}
               <div className="text-center">
                 <div className="w-48 h-48 mx-auto mb-6 rounded-lg border-2 border-accent/30 overflow-hidden">
@@ -92,15 +92,8 @@ export default function AboutPage() {
                 </p>
               </div>
 
-              {/* Pradeep */}
+              {/* Pradeep Nirvan */}
               <div className="text-center">
-                <div className="w-48 h-48 mx-auto mb-6 rounded-lg border-2 border-accent/30 overflow-hidden">
-                  <img
-                    src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Pradeep%20Nirvan-leqaDc73wCqiO0UcqwMhEUPIAifw8X.jpg"
-                    alt="Pradeep Nirvan"
-                    className="w-full h-full object-cover"
-                  />
-                </div>
                 <h3 className="text-xl font-bold text-foreground mb-2">
                   Pradeep Nirvan
                 </h3>

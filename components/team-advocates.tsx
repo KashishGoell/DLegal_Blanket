@@ -11,8 +11,7 @@ export default function TeamAdvocates() {
       name: "Pradeep Nirvan",
       title: "Advocate",
       qualifications: "M.A., LLB",
-      image:
-        "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Pradeep%20Nirvan-leqaDc73wCqiO0UcqwMhEUPIAifw8X.jpg",
+      image: null,
     },
   ]
 
@@ -36,16 +35,18 @@ export default function TeamAdvocates() {
         </div>
 
         {/* Featured Advocates */}
-        <div className="grid md:grid-cols-2 gap-12 max-w-4xl mx-auto mb-24">
+        <div className="grid md:grid-cols-1 gap-12 max-w-md mx-auto mb-24">
           {featuredAdvocates.map((advocate, index) => (
             <div key={index} className="text-center">
-              <div className="mb-8 overflow-hidden rounded-2xl shadow-lg">
-                <img
-                  src={advocate.image}
-                  alt={advocate.name}
-                  className="w-full h-80 object-cover"
-                />
-              </div>
+              {advocate.image ? (
+                <div className="mb-8 overflow-hidden rounded-2xl shadow-lg">
+                  <img
+                    src={advocate.image}
+                    alt={advocate.name}
+                    className="w-full h-80 object-cover"
+                  />
+                </div>
+              ) : null}
               <h3 className="text-2xl font-bold text-primary mb-2">
                 {advocate.name}
               </h3>
